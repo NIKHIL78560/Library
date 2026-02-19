@@ -1,0 +1,39 @@
+# Compiled Java files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.xml
+*.project
+*.classpath
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Build directories
+bin/
+target/
+.gradle/
+build/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
+
+# Environment files
+.env
+.env.local
+
+# Test input files (optional)
+demo_test.txt
+test_input.txt
+final_demo.txt
